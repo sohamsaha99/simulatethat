@@ -1,4 +1,5 @@
-source("simlib.R")
+# Load Rsim package
+library(Rsim)
 library(MASS)
 library(dplyr)
 library(ggplot2)
@@ -19,7 +20,11 @@ gen_fun <- function(p) {
   x <- rnorm(n, mean = mu0, sd = sigma)
   y <- rnorm(n, mean = mu1, sd = sigma)
 
-  list(x = x, y = y, mu0 = mu0, mu1 = mu1, sigma = sigma)
+  # Return separated data and truth
+  list(
+    data = list(x = x, y = y),
+    truth = list(mu0 = mu0, mu1 = mu1, sigma = sigma)
+  )
 }
 
 # Helper: Pooled Variance

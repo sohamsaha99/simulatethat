@@ -1,0 +1,17 @@
+Package: Rsim
+Title: A Flexible Simulation Library
+Version: 0.1.0
+Authors@R: person("Riddhiman", "Saha", email = "riddhiman1014@gmail.com", role = c("aut", "cre"))
+Description: Provides tools to define scenarios, generate data, run methods, and evaluate results for statistical simulations. Supports parallel processing, flexible output parsing, and organized result storage.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports:
+    dplyr,
+    purrr,
+    parallel,
+    tidyr,
+    pbapply
+Suggests:
+    testthat
+RoxygenNote: 7.3.3
