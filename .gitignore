@@ -1,0 +1,12 @@
+# Plots
+*.png
+*.pdf
+
+# R Data
+*.RData
+*.rds
+.RData
+.Rhistory
+
+# renv
+renv/
