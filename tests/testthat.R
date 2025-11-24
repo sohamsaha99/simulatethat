@@ -1,4 +1,4 @@
 library(testthat)
-library(Rsim)
+library(simulatethat)
 
-test_check("Rsim")
+test_check("simulatethat")

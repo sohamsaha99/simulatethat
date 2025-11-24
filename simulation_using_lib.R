@@ -1,8 +1,9 @@
 # Load Rsim package
-library(Rsim)
+library(simulatethat)
 library(MASS)
 library(dplyr)
 library(ggplot2)
+library(parallel)
 library(tidyr)
 
 # ==============================================================================

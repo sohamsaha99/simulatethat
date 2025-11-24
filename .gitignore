@@ -10,3 +10,6 @@
 
 # renv
 renv/
+
+# Simulation Results
+examples/results/

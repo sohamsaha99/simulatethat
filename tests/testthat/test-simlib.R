@@ -1,5 +1,5 @@
 # Load Rsim package
-library(Rsim)
+library(simulatethat)
 
 library(testthat)
 library(dplyr)

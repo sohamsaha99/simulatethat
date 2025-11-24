@@ -1,4 +1,4 @@
-Package: Rsim
+Package: simulatethat
 Title: A Flexible Simulation Library
 Version: 0.1.0
 Authors@R: person("Riddhiman", "Saha", email = "riddhiman1014@gmail.com", role = c("aut", "cre"))
